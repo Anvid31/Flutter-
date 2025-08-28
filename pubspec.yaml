@@ -1,0 +1,52 @@
+name: flutter_geolocalization
+description: "Una aplicación Flutter para geolocalización avanzada"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI y diseño
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  provider: ^6.1.2
+  flutter_riverpod: ^2.4.10
+  
+  # Mapbox y mapas
+  mapbox_maps_flutter: ^2.8.0
+  
+  # Geolocalización (versiones actualizadas)
+  geolocator: ^14.0.2
+  permission_handler: ^12.0.1
+  
+  # HTTP y datos
+  http: ^1.2.1
+  dio: ^5.4.1
+  
+  # MongoDB
+  mongo_dart: ^0.10.5
+  
+  # Almacenamiento y utilidades
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.2
+  
+  # JSON y serialización
+  json_annotation: ^4.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  json_serializable: ^6.7.1
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/
