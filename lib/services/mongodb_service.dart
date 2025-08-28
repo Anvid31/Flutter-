@@ -10,7 +10,6 @@ class MongoDbService {
   MongoDbService._internal();
 
   // Configuración de conexión
-  static const String _connectionString = 'mongodb+srv://mendozadiazjuandavid:NIRBvYlJsLPJ605v@cluster0.i4bvy.mongodb.net/geolocalization_flutter?retryWrites=true&w=majority';
   static const String _databaseName = 'geolocalization_flutter';
   static const String _collectionName = 'geojsons';
   
