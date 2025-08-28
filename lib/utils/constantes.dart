@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 class MapboxConstants {
   // Token de acceso de Mapbox (debe configurarse con tu token real)
-  static const String accessToken = 'pk.eyJ1IjoiZGF2aWQzMTA3IiwiYSI6ImNtZWJ0M2U1dzFhYXAyaW9jcnN2bDRqdGoifQ.uGaZrTGlq2wRX2wnz5vSTA';
   
   // URLs base de la API
   static const String baseUrl = 'https://api.mapbox.com';
